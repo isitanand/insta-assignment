@@ -1,0 +1,12 @@
+
+   info - Parameter 'key' could be a super parameter - lib\main.dart:12:9 - use_super_parameters
+   info - Parameter 'key' could be a super parameter - lib\widgets\carousel_indicator.dart:7:9 - use_super_parameters
+   info - Parameter 'key' could be a super parameter - lib\widgets\image_carousel.dart:8:9 - use_super_parameters
+   info - Parameter 'key' could be a super parameter - lib\widgets\pinch_zoom_image.dart:8:9 - use_super_parameters
+   info - Use interpolation to compose strings and values - lib\widgets\post_actions_bar.dart:40:47 - prefer_interpolation_to_compose_strings
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\post_card.dart:69:42 - deprecated_member_use
+   info - Parameter 'key' could be a super parameter - lib\widgets\shimmer_post.dart:5:9 - use_super_parameters
+   info - Parameter 'key' could be a super parameter - lib\widgets\shimmer_story.dart:5:9 - use_super_parameters
+   info - Parameter 'key' could be a super parameter - lib\widgets\stories_row.dart:37:9 - use_super_parameters
+   info - Parameter 'key' could be a super parameter - lib\widgets\story_avatar.dart:9:9 - use_super_parameters
+

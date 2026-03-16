@@ -1,0 +1,21 @@
+﻿Analyzing instagram_feed...                                     
+
+   info - Parameter 'key' could be a super parameter - lib\main.dart:12:9 - use_super_parameters
+   info - The private field _posts could be 'final' - lib\providers\feed_provider.dart:8:19 - prefer_final_fields
+   info - Use interpolation to compose strings and values - lib\repositories\post_repository.dart:49:21 - prefer_interpolation_to_compose_strings
+   info - Parameter 'key' could be a super parameter - lib\screens\feed_screen.dart:11:9 - use_super_parameters
+  error - Invalid constant value - lib\screens\feed_screen.dart:64:30 - invalid_constant
+  error - Undefined name 'CupertinoIcons' - lib\screens\feed_screen.dart:64:30 - undefined_identifier
+   info - Parameter 'key' could be a super parameter - lib\widgets\carousel_indicator.dart:7:9 - use_super_parameters
+   info - Parameter 'key' could be a super parameter - lib\widgets\image_carousel.dart:8:9 - use_super_parameters
+   info - Parameter 'key' could be a super parameter - lib\widgets\pinch_zoom_image.dart:7:9 - use_super_parameters
+warning - Unused import: 'package:cupertino_icons/cupertino_icons.dart' - lib\widgets\post_actions_bar.dart:3:8 - unused_import
+   info - Parameter 'key' could be a super parameter - lib\widgets\post_actions_bar.dart:10:9 - use_super_parameters
+warning - Unused import: 'story_avatar.dart' - lib\widgets\post_card.dart:7:8 - unused_import
+   info - Parameter 'key' could be a super parameter - lib\widgets\post_card.dart:12:9 - use_super_parameters
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\post_card.dart:102:42 - deprecated_member_use
+   info - Parameter 'key' could be a super parameter - lib\widgets\shimmer_post.dart:5:9 - use_super_parameters
+   info - Parameter 'key' could be a super parameter - lib\widgets\shimmer_story.dart:5:9 - use_super_parameters
+   info - Parameter 'key' could be a super parameter - lib\widgets\stories_row.dart:37:9 - use_super_parameters
+   info - Parameter 'key' could be a super parameter - lib\widgets\story_avatar.dart:9:9 - use_super_parameters
+
